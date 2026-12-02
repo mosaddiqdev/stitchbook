@@ -1,0 +1,5 @@
+sdv-raw-assets/
+*.zip
+node_modules/
+dist/
+.env
